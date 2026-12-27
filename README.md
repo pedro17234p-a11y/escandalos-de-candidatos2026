@@ -1,1 +1,1 @@
-# escandalos-de-candidatos2026
+# escandalos-de-candidatos

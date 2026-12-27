@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casos de corrupção e crimes dos candidatos à Presidência 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== CANDIDATOS ===== -->
+  <header>
+    <h1>Candidatos à Presidência 2026</h1>
+    <p>Casos de corrupção, crimes e lavagem de dinheiro, com o status jurídico de cada um. Escolha um candidato.</p>
+  </header>
+
+  <nav class="botoes" id="nav-candidatos">
+    <button data-id="lula">Lula (PT)</button>
+    <button data-id="flavio">Flávio Bolsonaro (PL)</button>
+    <button data-id="renan">Renan Santos (Missão)</button>
+    <button data-id="zema">Zema (Novo)</button>
+    <button data-id="caiado">Caiado (PSD)</button>
+    <button data-id="cury">Augusto Cury (Avante)</button>
+  </nav>
+
+  <main class="resultado" id="resultado-candidato" hidden></main>
+
+  <!-- ===== ESCÂNDALOS ===== -->
+  <header class="secao-escandalos">
+    <h1>Escândalos e processos mais famosos do Brasil</h1>
+    <p>Casos de corrupção, crimes e lavagem de dinheiro. Escolha um.</p>
+  </header>
+
+  <!-- Os data-id precisam ser iguais às chaves do escandalos.js -->
+  <nav class="botoes" id="nav-escandalos">
+    <button data-id="banco-master">Banco Master</button>
+    <button data-id="lava-jato">Operação Lava Jato (Petrolão)</button>
+    <button data-id="mensalao">Escândalo do Mensalão (2005)</button>
+    <button data-id="inss">Caso do INSS</button>
+    <button data-id="em-nome-do-pai">Operação "Em Nome do Pai"</button>
+    <button data-id="desvios-saude">Desvios em verbas públicas e saúde</button>
+  </nav>
+
+  <main class="resultado" id="resultado-escandalo" hidden></main>
+
+  <footer>
+    <p>Informações de reportagens e decisões públicas até 08/10/2026. Status podem mudar; confira as fontes e as certidões no DivulgaCandContas (TSE).</p>
+  </footer>
+
+  <script src="escandalos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
